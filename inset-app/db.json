@@ -1,0 +1,7 @@
+{
+  "products": [
+    { "id": 1, "name": "Computer", "price": 1300, "quantity": 10, "selected": true },
+    { "id": 2, "name": "Printer", "price": 300, "quantity": 20, "selected": false },
+    { "id": 3, "name": "Smartphone", "price": 800, "quantity": 5, "selected": true }
+  ]
+}
