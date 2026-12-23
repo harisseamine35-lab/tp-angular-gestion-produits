@@ -1,0 +1,7 @@
+/* Étape 2 : intégration de Bootstrap 5 et Bootstrap Icons */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.min.css";
+
+body {
+  background-color: #f5f7fb;
+}
