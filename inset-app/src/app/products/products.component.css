@@ -1,0 +1,7 @@
+.badge-toggle {
+  cursor: pointer;
+  user-select: none;
+}
+.badge-toggle:hover {
+  opacity: 0.8;
+}
