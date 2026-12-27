@@ -1,6 +1,7 @@
 # Activité Pratique Angular 19 — Gestion de Produits
 
-**Réalisé par :** Haress El Mostafa Amine
+- **Réalisé par :** Haress El Mostafa Amine
+- **Encadrant :** Pr. Mohamed YOUSSFI
 
 Projet réalisé d'après la vidéo du Pr. Mohamed YOUSSFI « Bases de Angular 19 - Demo et Concepts de base » et le sujet PDF.
 
