@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "inset-app": {
+    "mundia-app": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -13,7 +13,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/inset-app",
+            "outputPath": "dist/mundia-app",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": ["zone.js"],
@@ -43,8 +43,8 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
-            "production": { "buildTarget": "inset-app:build:production" },
-            "development": { "buildTarget": "inset-app:build:development" }
+            "production": { "buildTarget": "mundia-app:build:production" },
+            "development": { "buildTarget": "mundia-app:build:development" }
           },
           "defaultConfiguration": "development"
         },

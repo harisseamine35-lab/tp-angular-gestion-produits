@@ -7,7 +7,7 @@ Projet réalisé d'après la vidéo du Pr. Mohamed YOUSSFI « Bases de Angular 1
 
 | Dossier | Rôle | Port |
 |---|---|---|
-| `inset-app/` | Frontend Angular 19 Standalone + Bootstrap 5 + Bootstrap Icons | 4200 |
+| `mundia-app/` | Frontend Angular 19 Standalone + Bootstrap 5 + Bootstrap Icons | 4200 |
 | `inventory-backend/` | API REST Spring Boot 3 + Spring Data JPA + H2 + Swagger (`@CrossOrigin("*")`) | 8083 |
 
 ## 1. Lancer le backend
@@ -25,14 +25,14 @@ mvn spring-boot:run
 - Console H2 : http://localhost:8083/h2-console (URL JDBC `jdbc:h2:mem:products-db`)
 - Tests : `mvn test`
 
-> Sans Java : `cd inset-app && npm run api:mock` démarre un faux backend (json-server) sur le port 8083 à partir de `db.json`.
+> Sans Java : `cd mundia-app && npm run api:mock` démarre un faux backend (json-server) sur le port 8083 à partir de `db.json`.
 
 ## 2. Lancer le frontend
 
 Prérequis : Node.js 20 ou 22.
 
 ```bash
-cd inset-app
+cd mundia-app
 npm install
 npm start       # ou : ng serve
 ```
@@ -112,7 +112,7 @@ Ces captures montrent l'application Angular reliée au backend Spring Boot.
 
 | Partie | Commande | Tests | Résultat |
 |---|---|---|---|
-| Angular (`inset-app`) | `npm test` | 22 | `Executed 22 of 22 SUCCESS` |
+| Angular (`mundia-app`) | `npm test` | 22 | `Executed 22 of 22 SUCCESS` |
 | Spring Boot (`inventory-backend`) | `mvn test` | 4 | `Tests run: 4, Failures: 0, Errors: 0` |
 
 ## 7. CORS en bref
